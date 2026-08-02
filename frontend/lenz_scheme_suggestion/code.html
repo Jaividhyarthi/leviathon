@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LENZ In-Chat Scheme Suggestion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "outline": "#727972",
+                            "background": "#fcf9f4",
+                            "surface-bright": "#fcf9f4",
+                            "outline-variant": "#c2c8c1",
+                            "on-tertiary-fixed": "#161f00",
+                            "primary-fixed": "#c8ebd1",
+                            "on-tertiary-fixed-variant": "#3e4c16",
+                            "on-background": "#1c1c19",
+                            "tertiary-fixed-dim": "#bdce89",
+                            "primary": "#082717",
+                            "secondary-fixed": "#ffdbcd",
+                            "on-secondary-fixed": "#360f00",
+                            "secondary-container": "#fe9566",
+                            "on-secondary-container": "#762c04",
+                            "on-secondary": "#ffffff",
+                            "on-error": "#ffffff",
+                            "surface-tint": "#466551",
+                            "on-tertiary": "#ffffff",
+                            "tertiary-fixed": "#d9eaa3",
+                            "error-container": "#ffdad6",
+                            "surface-container-high": "#ebe8e3",
+                            "on-primary-fixed": "#022111",
+                            "error": "#ba1a1a",
+                            "surface-variant": "#e5e2dd",
+                            "primary-fixed-dim": "#accfb6",
+                            "on-primary": "#ffffff",
+                            "surface-container": "#f0ede9",
+                            "on-error-container": "#93000a",
+                            "surface-container-lowest": "#ffffff",
+                            "surface-dim": "#dcdad5",
+                            "surface-container-low": "#f6f3ee",
+                            "on-surface-variant": "#424843",
+                            "inverse-surface": "#31302d",
+                            "secondary-fixed-dim": "#ffb596",
+                            "on-tertiary-container": "#97a767",
+                            "inverse-on-surface": "#f3f0eb",
+                            "tertiary-container": "#2f3c06",
+                            "tertiary": "#1c2500",
+                            "on-surface": "#1c1c19",
+                            "secondary": "#99461e",
+                            "on-secondary-fixed-variant": "#7a3007",
+                            "surface-container-highest": "#e5e2dd",
+                            "primary-container": "#1f3d2b",
+                            "surface": "#fcf9f4",
+                            "on-primary-container": "#87a890",
+                            "inverse-primary": "#accfb6",
+                            "on-primary-fixed-variant": "#2f4d3a"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "stack-lg": "48px",
+                            "container-margin-mobile": "20px",
+                            "base": "8px",
+                            "stack-sm": "12px",
+                            "stack-md": "24px",
+                            "gutter": "24px",
+                            "container-margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                            "headline-md": [
+                                    "Playfair Display"
+                            ],
+                            "body-md": [
+                                    "Public Sans"
+                            ],
+                            "label-md": [
+                                    "Public Sans"
+                            ],
+                            "headline-lg-mobile": [
+                                    "Playfair Display"
+                            ],
+                            "body-lg": [
+                                    "Public Sans"
+                            ],
+                            "caption": [
+                                    "Public Sans"
+                            ],
+                            "headline-lg": [
+                                    "Playfair Display"
+                            ],
+                            "headline-xl": [
+                                    "Playfair Display"
+                            ]
+                    },
+                    "fontSize": {
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "label-md": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "letterSpacing": "0.05em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-lg-mobile": [
+                                    "28px",
+                                    {
+                                            "lineHeight": "36px",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "caption": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "headline-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "headline-xl": [
+                                    "48px",
+                                    {
+                                            "lineHeight": "56px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ]
+                    }
+            },
+                },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background h-full flex flex-col font-body-md antialiased md:max-w-[1200px] md:mx-auto relative">
+<!-- TopAppBar (Web & Mobile) -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface-dim z-40 shadow-sm border-b border-surface-container-high md:border-none md:shadow-[0px_4px_20px_rgba(31,61,43,0.08)]">
+<div class="flex justify-between items-center px-container-margin-mobile md:px-container-margin-desktop py-stack-sm w-full">
+<div class="flex items-center gap-4">
+<!-- Mobile Leading Icon -->
+<button class="md:hidden text-primary cursor-pointer active:scale-95 duration-150 p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-headline-md">arrow_back</span>
+</button>
+<div class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Leviathan</div>
+</div>
+<div class="flex items-center gap-4">
+<!-- Desktop Nav Links -->
+<nav class="hidden md:flex gap-6 mr-4">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Schemes</a>
+<a class="font-label-md text-label-md text-primary bg-primary-container text-on-primary-container px-4 py-2 rounded-full" href="#">LENZ</a>
+</nav>
+<button class="cursor-pointer active:scale-95 duration-150 w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-primary-container">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A tightly cropped, warm-toned editorial portrait of a rural Indian farmer wearing a traditional turban, smiling slightly against a soft cream background. Authentic documentary style photography highlighting civic trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGw8uMDfh45kU2TKFY6BmNRUeIl83vLhrU-TDG6Cx3TpbrXAPMylVU0aKsZOWTDyW1lA1ZBFULMjDao_iNUi7fBByG8hVbQdnp1Fhtra_KSa4_gxc9hJ_4R3cSYbMTezxmnXX1HgHtPbgVMHRrbxTEo4NPQrnIzlubDW_soWnAjYM5NOay5VwAl5oQlvbVyn8ZP2p8LIa8btGYS6ABxAhK0_bKyeRfpzKa8wyqOfWrHugy35xi7Gy8PA"/>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas (Chat Flow) -->
+<main class="flex-grow flex flex-col px-container-margin-mobile md:px-container-margin-desktop py-stack-md gap-stack-md pb-24 md:pb-stack-lg max-w-[800px] mx-auto w-full">
+<!-- User Message -->
+<div class="flex justify-end mb-stack-sm">
+<div class="bg-surface-container-high text-on-surface p-4 rounded-xl rounded-tr-sm max-w-[85%] shadow-sm">
+<p class="font-body-md text-body-md">Can you find schemes for a farmer in Haryana earning under ₹2 Lakhs?</p>
+</div>
+</div>
+<!-- LENZ Message -->
+<div class="flex flex-col gap-base mb-stack-sm w-full">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-on-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant text-on-surface p-4 rounded-xl rounded-tl-sm max-w-[85%] shadow-sm">
+<p class="font-body-md text-body-md">Based on your profile as a farmer in Haryana with an annual income below ₹2L, I've found a match.</p>
+</div>
+</div>
+<!-- Embedded Scheme Card -->
+<div class="ml-11 mt-2 w-full max-w-md">
+<div class="bg-surface-container-lowest rounded-[16px] shadow-[0px_4px_20px_rgba(31,61,43,0.08)] overflow-hidden border border-surface-variant/50 relative group">
+<div class="absolute top-4 left-4 z-10 bg-surface-container-lowest/90 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-1 shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-primary text-[14px]">agriculture</span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider text-[10px]">Agriculture</span>
+</div>
+<div class="h-32 w-full relative">
+<img alt="PM Kisan Field" class="w-full h-full object-cover" data-alt="A wide documentary shot of a lush green agricultural field in Haryana, India during early morning light. The sun is low, casting a warm golden glow over the crops. A farmer in traditional attire is faintly visible in the mid-ground. The image feels hopeful and deeply rooted in rural Indian life." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV-EYDmGHedmZRpGTRezQm-3sp9wEOwYxGTehukiZFr6l7Dgd11T6SsRC6Faaqcap9OSXA4Sfi7HD55reRw-D3l-J-d0xAVYbkQh_doGyX-5iXWRUqb9F7pljtj5ExXAY1mUeKWSv3LRbktHaKtY4Lo7id3VqqZPYGMpVCt9b437MXTT49uiqC6tqpt9ObrEYCIHdbFDnvQ1bCPcqeUjiRR05sQk5ywxKmtzCHX7CtXYb35KDazFACKQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+</div>
+<div class="p-5 flex flex-col gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">PM Kisan Samman Nidhi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Direct income support of ₹6,000 per year for all landholding farmer families, paid in three equal installments.</p>
+</div>
+<div class="flex gap-4 border-t border-surface-variant pt-4 mt-2">
+<div class="flex flex-col">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">Amount</span>
+<span class="font-label-md text-label-md text-primary">₹6,000 / yr</span>
+</div>
+<div class="flex flex-col border-l border-surface-variant pl-4">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider">Eligibility</span>
+<span class="font-label-md text-label-md text-primary">High Match</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<button class="flex-1 px-4 py-2.5 rounded-lg border-2 border-primary text-primary font-label-md text-label-md text-center hover:bg-surface-container-high transition-colors">
+                                View Details
+                            </button>
+<button class="flex-1 px-4 py-2.5 rounded-lg bg-[#C1653A] text-on-secondary font-label-md text-label-md text-center hover:bg-[#a65631] transition-colors shadow-sm">
+                                Let's Apply
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="ml-11 flex flex-wrap gap-2 mt-2">
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface text-on-surface-variant font-caption text-caption hover:bg-surface-container-high transition-colors">Show more schemes</button>
+<button class="px-3 py-1.5 rounded-full border border-surface-variant bg-surface text-on-surface-variant font-caption text-caption hover:bg-surface-container-high transition-colors">What documents do I need?</button>
+</div>
+</div>
+</main>
+<!-- Chat Input Area (Fixed above BottomNav on Mobile, Bottom of screen on Desktop) -->
+<div class="fixed md:sticky bottom-[72px] md:bottom-0 left-0 w-full bg-surface/95 backdrop-blur-md border-t border-surface-variant p-4 z-40 flex justify-center">
+<div class="max-w-[800px] w-full relative flex items-center">
+<button class="absolute left-3 text-on-surface-variant hover:text-primary transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<input class="w-full pl-12 pr-14 py-3 rounded-xl border-2 border-outline-variant bg-surface-container-lowest focus:border-primary focus:ring-0 font-body-md text-body-md text-on-surface placeholder:text-outline transition-colors shadow-sm" placeholder="Type a message..." type="text"/>
+<button class="absolute right-2 bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-surface-container-lowest dark:bg-surface-container-low shadow-[0px_-4px_20px_rgba(31,61,43,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-[10px] leading-tight">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">explore</span>
+<span class="font-label-md text-[10px] leading-tight">Schemes</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">forum</span>
+<span class="font-label-md text-[10px] leading-tight font-bold">LENZ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-[10px] leading-tight">Profile</span>
+</a>
+</nav>
+</body></html>

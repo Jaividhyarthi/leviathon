@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leviathan - Profile Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#2f3c06",
+                        "outline-variant": "#c2c8c1",
+                        "on-secondary-container": "#762c04",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-primary-fixed-variant": "#2f4d3a",
+                        "surface-container": "#f0ede9",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdbcd",
+                        "secondary-fixed-dim": "#ffb596",
+                        "inverse-on-surface": "#f3f0eb",
+                        "inverse-surface": "#31302d",
+                        "tertiary-fixed": "#d9eaa3",
+                        "surface-bright": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#7a3007",
+                        "on-surface": "#1c1c19",
+                        "surface-dim": "#dcdad5",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1f3d2b",
+                        "surface": "#fcf9f4",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#accfb6",
+                        "on-primary-container": "#87a890",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed-dim": "#accfb6",
+                        "background": "#fcf9f4",
+                        "primary-fixed": "#c8ebd1",
+                        "on-primary-fixed": "#022111",
+                        "tertiary-fixed-dim": "#bdce89",
+                        "on-background": "#1c1c19",
+                        "surface-container-low": "#f6f3ee",
+                        "outline": "#727972",
+                        "secondary-container": "#fe9566",
+                        "on-tertiary-fixed": "#161f00",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#97a767",
+                        "tertiary": "#1c2500",
+                        "error": "#ba1a1a",
+                        "primary": "#082717",
+                        "secondary": "#99461e",
+                        "on-tertiary-fixed-variant": "#3e4c16",
+                        "surface-tint": "#466551",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e5e2dd",
+                        "on-secondary-fixed": "#360f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "container-margin-mobile": "20px",
+                        "base": "8px",
+                        "container-margin-desktop": "64px",
+                        "stack-lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Public Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "caption": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .selection-card {
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+        .selection-card.selected {
+            background-color: theme('colors.primary-fixed');
+            border-color: theme('colors.primary-container');
+        }
+        .selection-card.selected .material-symbols-outlined {
+            color: theme('colors.primary-container');
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col items-center pt-8 px-container-margin-mobile md:px-container-margin-desktop">
+<!-- Progress Indicator -->
+<div class="w-full max-w-2xl mb-stack-lg">
+<div class="flex justify-between items-center mb-stack-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Step 2 of 3</span>
+<span class="font-label-md text-label-md text-primary">Profile Setup</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-2/3 rounded-full transition-all duration-500 ease-in-out"></div>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="w-full max-w-2xl flex-grow flex flex-col space-y-stack-lg pb-stack-lg">
+<header class="text-center">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-stack-sm">Your Occupation &amp; Income</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Help us tailor schemes and benefits specifically for your situation.</p>
+</header>
+<!-- Occupation Selection -->
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-md">What is your primary occupation?</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-gutter">
+<!-- Option 1 -->
+<div class="selection-card selected border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">agriculture</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Farmer</span>
+</div>
+<!-- Option 2 -->
+<div class="selection-card border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">school</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Student</span>
+</div>
+<!-- Option 3 -->
+<div class="selection-card border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">storefront</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Small Business</span>
+</div>
+<!-- Option 4 -->
+<div class="selection-card border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">work</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Employed</span>
+</div>
+<!-- Option 5 -->
+<div class="selection-card border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">elderly</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Retired</span>
+</div>
+<!-- Option 6 -->
+<div class="selection-card border-2 border-outline-variant rounded-xl p-4 flex flex-col items-center justify-center space-y-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(31,61,43,0.04)] hover:border-primary-container">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant">more_horiz</span>
+<span class="font-label-md text-label-md text-on-surface text-center">Other</span>
+</div>
+</div>
+</section>
+<!-- Income Selection -->
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-md">Annual Household Income</h2>
+<div class="space-y-stack-sm">
+<!-- Income Option 1 -->
+<label class="flex items-center p-4 border-2 border-outline-variant rounded-lg bg-surface-container-lowest cursor-pointer hover:border-primary-container transition-colors">
+<input class="form-radio h-5 w-5 text-primary-container focus:ring-primary-container border-outline" name="income" type="radio"/>
+<span class="ml-3 font-body-md text-body-md text-on-surface">Below ₹1,00,000</span>
+</label>
+<!-- Income Option 2 -->
+<label class="flex items-center p-4 border-2 border-primary-container rounded-lg bg-primary-fixed cursor-pointer transition-colors">
+<input checked="" class="form-radio h-5 w-5 text-primary-container focus:ring-primary-container border-primary-container" name="income" type="radio"/>
+<span class="ml-3 font-body-md text-body-md text-on-surface">₹1,00,001 - ₹3,00,000</span>
+</label>
+<!-- Income Option 3 -->
+<label class="flex items-center p-4 border-2 border-outline-variant rounded-lg bg-surface-container-lowest cursor-pointer hover:border-primary-container transition-colors">
+<input class="form-radio h-5 w-5 text-primary-container focus:ring-primary-container border-outline" name="income" type="radio"/>
+<span class="ml-3 font-body-md text-body-md text-on-surface">₹3,00,001 - ₹5,00,000</span>
+</label>
+<!-- Income Option 4 -->
+<label class="flex items-center p-4 border-2 border-outline-variant rounded-lg bg-surface-container-lowest cursor-pointer hover:border-primary-container transition-colors">
+<input class="form-radio h-5 w-5 text-primary-container focus:ring-primary-container border-outline" name="income" type="radio"/>
+<span class="ml-3 font-body-md text-body-md text-on-surface">Above ₹5,00,000</span>
+</label>
+</div>
+</section>
+<!-- Actions -->
+<div class="pt-stack-md flex justify-between items-center mt-auto">
+<button class="font-label-md text-label-md text-primary-container py-3 px-6 rounded-full hover:bg-surface-container-high transition-colors">
+                Back
+            </button>
+<button class="bg-primary-container text-on-primary font-label-md text-label-md py-3 px-8 rounded-full hover:opacity-90 transition-opacity">
+                Next Step
+            </button>
+</div>
+</main>
+<script>
+        // Simple script to toggle selection cards visually
+        document.querySelectorAll('.selection-card').forEach(card => {
+            card.addEventListener('click', function() {
+                // Remove selected from siblings in the grid
+                this.parentNode.querySelectorAll('.selection-card').forEach(c => c.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+
+        // Sync radio button styling visually (basic implementation)
+        const radioLabels = document.querySelectorAll('input[type="radio"]');
+        radioLabels.forEach(radio => {
+            radio.addEventListener('change', function() {
+                // Reset all
+                document.querySelectorAll('input[type="radio"]').forEach(r => {
+                    const parent = r.closest('label');
+                    parent.classList.remove('border-primary-container', 'bg-primary-fixed');
+                    parent.classList.add('border-outline-variant', 'bg-surface-container-lowest');
+                });
+                // Highlight selected
+                if(this.checked) {
+                    const parent = this.closest('label');
+                    parent.classList.remove('border-outline-variant', 'bg-surface-container-lowest');
+                    parent.classList.add('border-primary-container', 'bg-primary-fixed');
+                }
+            });
+        });
+    </script>
+</body></html>

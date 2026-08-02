@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Unified Applications Hub - Leviathan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#727972",
+                        "background": "#fcf9f4",
+                        "surface-bright": "#fcf9f4",
+                        "outline-variant": "#c2c8c1",
+                        "on-tertiary-fixed": "#161f00",
+                        "primary-fixed": "#c8ebd1",
+                        "on-tertiary-fixed-variant": "#3e4c16",
+                        "on-background": "#1c1c19",
+                        "tertiary-fixed-dim": "#bdce89",
+                        "primary": "#082717",
+                        "secondary-fixed": "#ffdbcd",
+                        "on-secondary-fixed": "#360f00",
+                        "secondary-container": "#fe9566",
+                        "on-secondary-container": "#762c04",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#466551",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#d9eaa3",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#ebe8e3",
+                        "on-primary-fixed": "#022111",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e5e2dd",
+                        "primary-fixed-dim": "#accfb6",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#f0ede9",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#dcdad5",
+                        "surface-container-low": "#f6f3ee",
+                        "on-surface-variant": "#424843",
+                        "inverse-surface": "#31302d",
+                        "secondary-fixed-dim": "#ffb596",
+                        "on-tertiary-container": "#97a767",
+                        "inverse-on-surface": "#f3f0eb",
+                        "tertiary-container": "#2f3c06",
+                        "tertiary": "#1c2500",
+                        "on-surface": "#1c1c19",
+                        "secondary": "#99461e",
+                        "on-secondary-fixed-variant": "#7a3007",
+                        "surface-container-highest": "#e5e2dd",
+                        "primary-container": "#1f3d2b",
+                        "surface": "#fcf9f4",
+                        "on-primary-container": "#87a890",
+                        "inverse-primary": "#accfb6",
+                        "on-primary-fixed-variant": "#2f4d3a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "container-margin-mobile": "20px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "gutter": "24px",
+                        "container-margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "body-md": ["Public Sans"],
+                        "label-md": ["Public Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Public Sans"],
+                        "caption": ["Public Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pb-24 md:pb-0">
+<!-- Desktop Navigation Drawer (Hidden on Mobile) -->
+<nav class="hidden md:flex flex-col h-full w-80 fixed left-0 top-0 z-[60] bg-surface dark:bg-surface-dim shadow-[0px_4px_20px_rgba(31,61,43,0.08)] py-stack-lg">
+<div class="px-6 mb-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 border-2 border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of an Indian citizen in a well-lit environment. The lighting is warm and natural, reflecting an editorial documentarian style. The person has a neutral, approachable expression. The background is slightly blurred but suggests a modern institutional setting, fitting the Leviathan brand's focus on credibility and clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ0H2vY8HbAFT2YG70cvZrxT2449-o2G4b6Yg1z5otsFkT-JajmLJlD6Zrn3rKO_djiTqqxHc73x30q6HpnT4YSE_c9BWPt4LBCrbb6xi5qGZSJGML42u83F0aQTU_L14_Pt6gsOEpxM8eEf56Ff4ojsL-7RD5mZyeTtTVm6SxVrMOjswphrZHQmiZHtR0YrNxTwVA1jK6pVrDQunWQMoUk-I1uDzYwW9pC8DkVtGq8rDtxdY3rqaENQ"/>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Citizen Profile</h2>
+<p class="font-caption text-caption text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">verified</span> Verified via Aadhaar
+                </p>
+<p class="font-caption text-caption text-outline mt-1">v1.0.4</p>
+</div>
+</div>
+<ul class="flex-1 px-4 space-y-2">
+<li>
+<a class="flex items-center gap-4 px-4 py-3 rounded-r-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-4 py-3 bg-primary-fixed text-on-primary-fixed font-bold rounded-r-full cursor-pointer" href="#">
+<span class="material-symbols-outlined" data-icon="assignment" data-weight="fill">assignment</span>
+<span class="font-label-md text-label-md">My Applications</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-4 py-3 rounded-r-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-label-md text-label-md">DigiLocker</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-4 py-3 rounded-r-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="rule">rule</span>
+<span class="font-label-md text-label-md">Eligibility Check</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-4 py-3 rounded-r-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<main class="md:ml-80 min-h-screen">
+<!-- TopAppBar (Mobile & Desktop) -->
+<header class="w-full top-0 sticky z-50 flex justify-between items-center px-container-margin-mobile md:px-container-margin-desktop py-stack-sm bg-surface dark:bg-surface-dim shadow-sm md:shadow-none">
+<div class="flex items-center gap-4 md:hidden">
+<button class="text-on-surface-variant active:scale-95 duration-150 p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight">Leviathan</h1>
+<div class="flex items-center md:hidden">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of an Indian citizen in a well-lit environment. The lighting is warm and natural, reflecting an editorial documentarian style. The person has a neutral, approachable expression. The background is slightly blurred but suggests a modern institutional setting, fitting the Leviathan brand's focus on credibility and clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLaZCzey21NmUVpuclLi7Gk51JkLwHC1HhMVIDusqPJcU0F7eem-265ytNzQFtD9cDjqCzt8CcMbIFj_tqp3ZDs35k4ZdhoR8UZST_uBkNkDKht48UZY-k3-S_SgcUCeQ7acxT8UHA5VeglTbpmu9HOcPPriJcRGXDvdC3tWOLaEwMMPuFE0lY-MLDL_vL6FKcyREI_tnNXfj42s42RMMc79NnCCTNTLyssNXxV751WbaAV17SPqudgw"/>
+</div>
+</div>
+</header>
+<!-- Page Canvas -->
+<div class="px-container-margin-mobile md:px-container-margin-desktop py-stack-md max-w-[1200px] mx-auto">
+<div class="mb-stack-lg">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">My Applications</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Track and manage your ongoing and past applications across all services.</p>
+</div>
+<!-- Filter Chips -->
+<div class="flex overflow-x-auto pb-4 mb-stack-md gap-3 hide-scrollbar w-full">
+<button class="whitespace-nowrap px-6 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary-container border-2 border-transparent transition-all">
+                    All
+                </button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface border-2 border-outline-variant hover:border-primary transition-all">
+                    Schemes
+                </button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface border-2 border-outline-variant hover:border-primary transition-all">
+                    Loans
+                </button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface border-2 border-outline-variant hover:border-primary transition-all">
+                    Insurance
+                </button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface border-2 border-outline-variant hover:border-primary transition-all">
+                    Documents
+                </button>
+</div>
+<!-- Applications Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1: Scheme (Under Review) -->
+<div class="bg-surface-container-lowest rounded-[16px] p-6 shadow-[0px_4px_20px_rgba(31,61,43,0.08)] border border-surface-variant flex flex-col relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="account_balance">account_balance</span>
+                            Scheme
+                        </span>
+<span class="font-label-md text-label-md text-secondary flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span> Under Review
+                        </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 line-clamp-2">PM Kisan Samman Nidhi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Application ID: #PMK-2023-8941</p>
+<div class="mt-auto">
+<div class="flex justify-between items-center mb-2">
+<span class="font-caption text-caption text-outline">Progress</span>
+<span class="font-label-md text-label-md text-primary">60%</span>
+</div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[60%]"></div>
+</div>
+</div>
+</div>
+<!-- Card 2: Document (Completed) -->
+<div class="bg-surface-container-lowest rounded-[16px] p-6 shadow-[0px_4px_20px_rgba(31,61,43,0.08)] border border-surface-variant flex flex-col relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="description">description</span>
+                            Document
+                        </span>
+<span class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container">check_circle</span> Completed
+                        </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 line-clamp-2">Aadhaar Address Update</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Application ID: #AAD-UPD-4421</p>
+<div class="mt-auto pt-4 border-t border-surface-variant flex justify-end">
+<button class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors flex items-center gap-1">
+                            View Document <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Insurance (In Progress) -->
+<div class="bg-surface-container-lowest rounded-[16px] p-6 shadow-[0px_4px_20px_rgba(31,61,43,0.08)] border border-surface-variant flex flex-col relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="health_and_safety">health_and_safety</span>
+                            Insurance
+                        </span>
+<span class="font-label-md text-label-md text-tertiary-container flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span> In Progress
+                        </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 line-clamp-2">Crop Insurance (Kharif)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Application ID: #CROP-KH-0092</p>
+<div class="mt-auto">
+<div class="flex justify-between items-center mb-2">
+<span class="font-caption text-caption text-outline">Action Required</span>
+<span class="font-label-md text-label-md text-error">Upload Khasra</span>
+</div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden mb-4">
+<div class="bg-primary h-full w-[30%]"></div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary font-label-md text-label-md rounded border-2 border-primary hover:bg-primary-container transition-colors text-center">
+                            Resume Application
+                        </button>
+</div>
+</div>
+<!-- Card 4: Loan (Not Started) -->
+<div class="bg-surface-container-lowest rounded-[16px] p-6 shadow-[0px_4px_20px_rgba(31,61,43,0.08)] border border-surface-variant flex flex-col relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="payments">payments</span>
+                            Loan
+                        </span>
+<span class="font-label-md text-label-md text-outline flex items-center gap-1">
+                             Not Started
+                        </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 line-clamp-2">MUDRA Loan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Draft saved on Oct 12, 2023</p>
+<div class="mt-auto pt-4 border-t border-surface-variant flex justify-between items-center">
+<span class="font-caption text-caption text-outline">Expires in 5 days</span>
+<button class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors flex items-center gap-1">
+                            Continue <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile Bottom NavBar (Hidden on Desktop) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-surface-container-lowest dark:bg-surface-container-low shadow-[0px_-4px_20px_rgba(31,61,43,0.08)] pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1 text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label-md text-label-md mt-1 text-[10px]">Schemes</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="forum" data-weight="fill">forum</span>
+<span class="font-label-md text-label-md mt-1 text-[10px] hidden">LENZ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-200 ease-in-out active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1 text-[10px]">Profile</span>
+</a>
+</nav>
+<style>
+        /* Utility to hide scrollbar but allow scrolling */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* iOS safe area padding for bottom nav */
+        @supports (padding-bottom: env(safe-area-inset-bottom)) {
+            .pb-safe {
+                padding-bottom: calc(env(safe-area-inset-bottom) + 12px);
+            }
+        }
+    </style>
+</body></html>

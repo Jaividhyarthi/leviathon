@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PM Kisan Samman Nidhi - Detail</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config from Style Guidance -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#2f3c06",
+                        "outline-variant": "#c2c8c1",
+                        "on-secondary-container": "#762c04",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-primary-fixed-variant": "#2f4d3a",
+                        "surface-container": "#f0ede9",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdbcd",
+                        "secondary-fixed-dim": "#ffb596",
+                        "inverse-on-surface": "#f3f0eb",
+                        "inverse-surface": "#31302d",
+                        "tertiary-fixed": "#d9eaa3",
+                        "surface-bright": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#7a3007",
+                        "on-surface": "#1c1c19",
+                        "surface-dim": "#dcdad5",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1f3d2b",
+                        "surface": "#fcf9f4",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#accfb6",
+                        "on-primary-container": "#87a890",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed-dim": "#accfb6",
+                        "background": "#fcf9f4",
+                        "primary-fixed": "#c8ebd1",
+                        "on-primary-fixed": "#022111",
+                        "tertiary-fixed-dim": "#bdce89",
+                        "on-background": "#1c1c19",
+                        "surface-container-low": "#f6f3ee",
+                        "outline": "#727972",
+                        "secondary-container": "#fe9566",
+                        "on-tertiary-fixed": "#161f00",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#97a767",
+                        "tertiary": "#1c2500",
+                        "error": "#ba1a1a",
+                        "primary": "#082717",
+                        "secondary": "#99461e",
+                        "on-tertiary-fixed-variant": "#3e4c16",
+                        "surface-tint": "#466551",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e5e2dd",
+                        "on-secondary-fixed": "#360f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "container-margin-mobile": "20px",
+                        "base": "8px",
+                        "container-margin-desktop": "64px",
+                        "stack-lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Public Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "caption": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #dcdad5;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pb-24 md:pb-0">
+<!-- TopAppBar Shared Component -->
+<header class="sticky top-0 w-full z-50 bg-surface md:bg-surface-container-low transition-colors duration-300">
+<div class="flex justify-between items-center h-16 px-container-margin-mobile w-full max-w-7xl mx-auto">
+<button aria-label="Go back" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container-high transition-colors text-primary dark:text-primary-fixed">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed flex-1 text-center truncate px-4">
+                Leviathan
+            </h1>
+<button aria-label="Profile" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container-high transition-colors text-primary dark:text-primary-fixed">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto md:px-container-margin-desktop md:grid md:grid-cols-12 md:gap-gutter relative">
+<!-- Hero Section & Mobile Image -->
+<div class="md:col-span-12 relative w-full h-64 md:h-96 md:rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(31,61,43,0.08)]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A high-quality, editorial documentary-style photograph of a lush Indian farm during a golden sunrise. The image features a vast, neatly organized field of crops with warm, natural sunlight illuminating the scene. The aesthetic is modern institutional, focusing on authentic Indian agricultural contexts, with warm color temperatures that harmonize with cream and tertiary green palettes. The mood is hopeful, grounded, and deeply reliable." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-JbK7OLvhqhx8k8uKoRbsNK6FMkHDdBdcnjcDw2nbvuGeoXGHdcReGnLo_klUTT37OUtj97ve4GHhR6RQUN5fJN2V3fgsbHkSMphhV-NETxREFkTFObCRKW_qm08OPQ-sM1l5zCa6KxBNR-Fa1UhhSEEsDK7j4rdhB5fs1eojrFMSA8TkSNgx2UiOrICKqS5zfBv7FoQc0s1FQO7j_3Qjp5U6m3Sn3-zY-eFy5GYFi98tNyZiys4kmw')"></div>
+<!-- Gradient overlay for text readability if needed on mobile, though we push content below -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent md:hidden"></div>
+</div>
+<!-- Detail Card Content -->
+<article class="relative z-10 md:col-span-8 md:col-start-3 bg-surface-container-lowest -mt-12 md:-mt-24 mx-4 md:mx-0 rounded-t-3xl md:rounded-xl px-container-margin-mobile py-stack-md shadow-[0px_4px_20px_rgba(31,61,43,0.08)]">
+<!-- Header Info -->
+<header class="mb-stack-lg border-b border-surface-variant pb-stack-md">
+<div class="flex flex-wrap items-center gap-2 mb-3">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+                        Agriculture
+                    </span>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+                        Central Gov.
+                    </span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface mb-2">
+                    PM Kisan Samman Nidhi
+                </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                    Ministry of Agriculture &amp; Farmers Welfare
+                </p>
+<!-- Prominent Benefit -->
+<div class="flex items-center gap-4 p-4 bg-tertiary-fixed/20 border border-tertiary-fixed-dim rounded-xl">
+<div class="flex-shrink-0 w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-1">Direct Benefit</p>
+<p class="font-headline-md text-headline-md text-tertiary">₹6,000 / year benefit</p>
+</div>
+</div>
+</header>
+<!-- Section: Why you qualify -->
+<section class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">fact_check</span>
+                    Why you qualify
+                </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                    Based on your profile, you meet the primary criteria for this scheme.
+                </p>
+<ul class="space-y-3">
+<!-- Checked item state -->
+<li class="flex items-start gap-3 p-4 rounded-lg bg-primary-fixed/30 border border-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-semibold">Landholding Farmer</p>
+<p class="font-caption text-caption text-on-surface-variant mt-1">You are registered as a farmer with cultivable land.</p>
+</div>
+</li>
+<li class="flex items-start gap-3 p-4 rounded-lg bg-primary-fixed/30 border border-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-semibold">Valid Bank Account</p>
+<p class="font-caption text-caption text-on-surface-variant mt-1">Aadhaar-seeded bank account is active.</p>
+</div>
+</li>
+<!-- Unchecked item state for contrast -->
+<li class="flex items-start gap-3 p-4 rounded-lg border border-outline-variant bg-surface-bright">
+<span class="material-symbols-outlined text-outline mt-0.5">radio_button_unchecked</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Income Criteria</p>
+<p class="font-caption text-caption text-on-surface-variant mt-1">Must not belong to higher income groups or pay income tax.</p>
+</div>
+</li>
+</ul>
+</section>
+<!-- Section: Documents Required -->
+<section class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">folder_open</span>
+                    Documents Required
+                </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-surface-variant shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-label-md text-label-md">1</div>
+<p class="font-body-md text-body-md text-on-surface">Aadhaar Card</p>
+</div>
+<div class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-surface-variant shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-label-md text-label-md">2</div>
+<p class="font-body-md text-body-md text-on-surface">Land Records (Khatauni)</p>
+</div>
+<div class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-surface-variant shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-label-md text-label-md">3</div>
+<p class="font-body-md text-body-md text-on-surface">Bank Account Details</p>
+</div>
+</div>
+</section>
+</article>
+<!-- Desktop Sidebar (Optional enhancement for bento grid feel) -->
+<aside class="hidden md:block md:col-span-4 md:col-start-9 mt-12 space-y-stack-md">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0px_4px_20px_rgba(31,61,43,0.08)]">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Application Status</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Ready to begin your application process for PM Kisan Samman Nidhi.</p>
+<!-- Desktop CTA -->
+<button class="w-full py-4 px-6 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+<span class="">Start Application</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6">
+<h4 class="font-label-md text-label-md text-on-surface mb-2 uppercase tracking-wider">Need Help?</h4>
+<p class="font-caption text-caption text-on-surface-variant mb-4">Contact the national helpline for assistance with your application.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 hover:underline" href="#">
+<span class="material-symbols-outlined text-sm">call</span> 155261
+                </a>
+</div>
+</aside>
+</main>
+<!-- Mobile Sticky CTA -->
+<div class="md:hidden fixed bottom-[112px] left-0 w-full p-4 bg-surface/90 backdrop-blur-sm border-t border-surface-variant z-40">
+<button class="w-full py-3 px-6 rounded-xl bg-secondary text-on-secondary font-label-md text-label-md shadow-lg active:scale-95 transition-transform flex items-center justify-center gap-2">
+<span class="">Start Application</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- BottomNavBar Shared Component -->
+<div class="md:hidden fixed bottom-[72px] left-0 w-full z-40 bg-primary-container py-2 px-4 flex justify-between items-center border-t border-primary-fixed-dim">
+    <span class="text-on-primary-container font-label-md text-label-md">Ask LENZ</span>
+    <button class="text-on-primary-container font-label-md text-label-md hover:underline active:scale-95 transition-transform">
+        Tap to chat
+    </button>
+</div><nav class="md:hidden fixed bottom-0 w-full z-50 shadow-[0px_-4px_20px_rgba(31,61,43,0.08)] bg-surface pb-safe">
+<div class="flex justify-around items-center px-container-margin-mobile py-base h-[72px]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high transition-all scale-95 active:scale-90 transition-transform p-2 rounded-xl group w-16" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:fill-current">home</span>
+<span class="font-label-md text-label-md text-[10px]">Home</span>
+</a>
+<!-- Active State: Explore -->
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1.5 hover:bg-surface-container-high transition-all scale-95 active:scale-90 transition-transform w-16" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-md text-label-md text-[10px]">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high transition-all scale-95 active:scale-90 transition-transform p-2 rounded-xl group w-16" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:fill-current">description</span>
+<span class="font-label-md text-label-md text-[10px]">Applications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-high transition-all scale-95 active:scale-90 transition-transform p-2 rounded-xl group w-16" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:fill-current">person</span>
+<span class="font-label-md text-label-md text-[10px]">Profile</span>
+</a>
+</div>
+</nav>
+<style>
+        /* Safe area padding for mobile devices with notches/home indicators */
+        @supports (padding-bottom: env(safe-area-inset-bottom)) {
+            .pb-safe {
+                padding-bottom: env(safe-area-inset-bottom);
+            }
+        }
+    </style>
+
+
+</body></html>

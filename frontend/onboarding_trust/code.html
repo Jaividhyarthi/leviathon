@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leviathan - Onboarding</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#2f3c06",
+                        "outline-variant": "#c2c8c1",
+                        "on-secondary-container": "#762c04",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-primary-fixed-variant": "#2f4d3a",
+                        "surface-container": "#f0ede9",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdbcd",
+                        "secondary-fixed-dim": "#ffb596",
+                        "inverse-on-surface": "#f3f0eb",
+                        "inverse-surface": "#31302d",
+                        "tertiary-fixed": "#d9eaa3",
+                        "surface-bright": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#7a3007",
+                        "on-surface": "#1c1c19",
+                        "surface-dim": "#dcdad5",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1f3d2b",
+                        "surface": "#fcf9f4",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#accfb6",
+                        "on-primary-container": "#87a890",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed-dim": "#accfb6",
+                        "background": "#fcf9f4",
+                        "primary-fixed": "#c8ebd1",
+                        "on-primary-fixed": "#022111",
+                        "tertiary-fixed-dim": "#bdce89",
+                        "on-background": "#1c1c19",
+                        "surface-container-low": "#f6f3ee",
+                        "outline": "#727972",
+                        "secondary-container": "#fe9566",
+                        "on-tertiary-fixed": "#161f00",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#97a767",
+                        "tertiary": "#1c2500",
+                        "error": "#ba1a1a",
+                        "primary": "#082717",
+                        "secondary": "#99461e",
+                        "on-tertiary-fixed-variant": "#3e4c16",
+                        "surface-tint": "#466551",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e5e2dd",
+                        "on-secondary-fixed": "#360f00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "container-margin-mobile": "20px",
+                        "base": "8px",
+                        "container-margin-desktop": "64px",
+                        "stack-lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Public Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "caption": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background w-full min-h-screen flex items-center justify-center font-sans antialiased selection:bg-primary-fixed selection:text-on-primary-fixed text-on-background">
+<!-- Mobile Screen Container -->
+<main class="w-full max-w-md h-[100dvh] relative flex flex-col bg-surface shadow-2xl overflow-hidden mx-auto sm:h-[850px] sm:my-8 sm:rounded-[40px] sm:border-[8px] sm:border-surface-container-highest">
+<!-- Photographic Canvas Area (Top) -->
+<div class="relative flex-1 w-full bg-surface-variant overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover object-top filter contrast-[0.95]" data-alt="Editorial style documentarian photography of a young Indian mother gently holding her child. Authentic, warm natural lighting illuminating their faces softly. The scene is set in a modest, tidy local environment hinting at rural India. The mood is hopeful, secure, and deeply human. The color palette features earthy tones, warm terracotta, and subtle greens, perfectly complementing a modern institutional design with a warm cream base. High resolution, shallow depth of field focusing on their expressions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjA0E9fkOqvIMKy8h-0Emc6VpOv7IlQmtetVBrORCfKoaD-fDKZr8GOZ7PyH9AHPbLVjRIlgHwZHcoE6H0KT1F35PiZGgSU5VjqB7aQ3FGpN6YAt4fy8Y0NfMAfKd2WIXq6Fiw6CqK1mbGu_f8VmNRDxtEueNtFbAwmQXlF6ypxqFa6ZUBbHXBCiANXb0dSp7AFijDq6oHid8B92izS7eDMQqUDCaps3JN1-UAzSUnqPbXKqDNbfjVJw"/>
+<!-- Soft gradient overlay to blend image into the cream surface below if needed, though hard cut is more editorial -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-40"></div>
+</div>
+<!-- Editorial Content Container (Bottom) -->
+<div class="relative w-full bg-surface px-container-margin-mobile pt-stack-lg pb-stack-lg flex flex-col items-center text-center z-10 shadow-[0px_-10px_30px_rgba(31,61,43,0.05)] rounded-t-3xl -mt-6">
+<!-- Typography -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-stack-sm w-full">
+                Civic trust, delivered.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-[320px]">
+                Secure access to state and central welfare programs with complete privacy.
+            </p>
+<!-- Progress Indicators -->
+<div class="flex items-center justify-center gap-2 mb-stack-md w-full">
+<div class="w-2 h-2 rounded-full bg-surface-container-highest transition-all duration-300"></div>
+<div class="w-8 h-2 rounded-full bg-primary-container transition-all duration-300"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-highest transition-all duration-300"></div>
+</div>
+<!-- Primary Action -->
+<button class="w-full h-14 bg-primary-container text-on-primary font-label-md text-label-md rounded-full flex items-center justify-center transition-colors hover:bg-primary active:scale-[0.98]">
+                Continue
+            </button>
+</div>
+</main>
+</body></html>
